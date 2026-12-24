@@ -1,0 +1,29 @@
+package com.capgemini.training.basics;
+
+import java.util.Scanner;
+
+/**
+ * Calculates simple interest from principal, rate, and time.
+ *
+ * @author Siddharth Biswas
+ * @since 24-12-2026
+ */
+public class SimpleInterest {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Enter Principal: ");
+        double principal = input.nextDouble();
+
+        System.out.print("Enter Rate: ");
+        double rate = input.nextDouble();
+
+        System.out.print("Enter Time: ");
+        double time = input.nextDouble();
+
+        double simpleInterest = (principal * rate * time) / 100.0;
+        System.out.println("Simple Interest: " + simpleInterest);
+
+        input.close();
+    }
+}
