@@ -20,6 +20,7 @@ public class AddTwoNumbers {
 
         double sum = firstNumber + secondNumber;
         System.out.println("Sum: " + sum);
+        
 
         input.close();
     }
